@@ -1,0 +1,1 @@
+print(*reversed(list(input())), sep='')
